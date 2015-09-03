@@ -13,7 +13,7 @@
   - [x] Fix several known issues
 - [ ] Release a 3rd alpha version to add useful features
   - [x] Add behavior tests (WIP: https://github.com/lambdalisue/vim-gita/issues/35)
-  - [ ] Add git blame interface (WIP: https://github.com/lambdalisue/vim-gita/pull/29)
+  - [x] Add git blame interface (WIP: https://github.com/lambdalisue/vim-gita/pull/29)
   - [ ] Add git add -p interface
   - [ ] Add git reset -p interface
   - [ ] Add git branch interface (to checkout, merge, rebase, etc.)
