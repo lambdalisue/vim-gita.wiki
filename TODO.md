@@ -14,13 +14,13 @@
 - [ ] Release a 3rd alpha version to add useful features
   - [x] Add behavior tests (WIP: https://github.com/lambdalisue/vim-gita/issues/35)
   - [x] Add git blame interface (WIP: https://github.com/lambdalisue/vim-gita/pull/29)
-  - [ ] Add git add -p interface
-  - [ ] Add git reset -p interface
-  - [ ] Add git branch interface (to checkout, merge, rebase, etc.)
-  - [ ] Add git grep interface? (I'm ok with unite-grep-vcs but it is better if vim-gita support grep)
+  - [x] Add git add -p interface
+  - [x] Add git reset -p interface
+  - [x] Add git branch interface (to checkout, merge, rebase, etc.)
+  - [x] Add git grep interface? (I'm ok with unite-grep-vcs but it is better if vim-gita support grep)
   - [ ] Add hints mechanisms to tell features (WIP: https://github.com/lambdalisue/vim-gita/pull/27)
 - [ ] Release a beta version to find/fix bugs
-  - [ ] Write a better document
+  - [x] Write a better document
   - [ ] Write a CONTRIBUTE.md
   - [ ] Add Unite.vim integrations or create an external harmonic plugin
 - [ ] Release a product version to help the world!
